@@ -15,8 +15,10 @@ I like taking a messy, manual process, like copying emails into spreadsheets or 
 
 ## Featured projects
 
-- **[lead-tracker](https://github.com/AbrarShuvo/lead-tracker):** turns incoming lead emails into an organized Excel pipeline with a conversion dashboard
-- **[loom-to-tasks](https://github.com/AbrarShuvo/loom-to-tasks):** uses AI to extract structured tasks and decisions from meeting transcripts, with an automated test suite
+- **[Loom to Tasks](https://github.com/AbrarShuvo/loom-to-tasks):** uses AI to extract structured tasks and decisions from meeting transcripts, with an automated test suite. Case study: [Loom to Tasks — Abrar Zamil](https://abrarshuvo.github.io/loom-to-tasks.html)
+- **[Lead Tracker](https://abrarshuvo.github.io/lead-tracker.html):** turns incoming lead emails into an organized Excel pipeline with a conversion dashboard
+- **[Glass Bento](https://github.com/AbrarShuvo/Glass-bento-portfolio):** free frosted-glass portfolio template for students and freelancers. Case study: [Glass Bento — Abrar Zamil](https://abrarshuvo.github.io/glass-bento.html)
+- **[RxGuard](https://github.com/AbrarShuvo/rxguard-hackathon-2):** reads a prescription and a lab report together to catch drug-vs-lab conflicts. Case study: [RxGuard — Abrar Zamil](https://abrarshuvo.github.io/rxguard.html) · Live demo: [rxguard-9lj1.vercel.app](https://rxguard-9lj1.vercel.app/)
 
 ## Tech stack
 
